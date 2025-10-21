@@ -1,0 +1,51 @@
+@import url(styles.css);
+
+/* Contenedor de cuadrícula */
+.grid-capas-superposicion{
+    display: grid;
+    grid-template-columns: repeat(2, 250px);
+    grid-template-rows: repeat(2, 250px);
+    justify-content: center;
+    align-content: center;
+    gap: 15px;
+}
+
+/* Celdas básicas */
+.celda {
+    background-color:olive;
+    color: palegreen;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Imagen en la celda 3 */
+.celda3 .imagen {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1; /* capa inferior */
+}
+
+/* Texto superpuesto */
+.celda3 .texto-superpuesto {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, 5%);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 10px 20px;
+    border-radius: 6px;
+    z-index: 2; /* capa superior */
+}

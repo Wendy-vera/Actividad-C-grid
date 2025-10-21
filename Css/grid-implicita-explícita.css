@@ -1,0 +1,23 @@
+@import url(styles.css);
+
+
+/* Contenedor de la cuadrícula */
+.grid-implicita-explicita{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas explícitas */
+    grid-template-rows: repeat(2, 100px);  /* 2 filas explícitas */
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+
+/* Diferenciar celdas explícitas e implícitas */
+.item:nth-child(-n+6) {
+    background-color:yellowgreen;  /* Grid explícita */
+    color: white;
+}
+
+.item:nth-child(n+7) {
+    background-color:tomato;  /*Grid implícita */
+    color: #000;
+}

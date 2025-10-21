@@ -1,0 +1,13 @@
+@import url(styles.css);
+
+.grid-primera-cuadricula {
+    display: grid;
+    grid-template-columns: repeat(2, 200px);
+    grid-template-rows: repeat(2, 150px);
+}
+
+.item {
+    background-color:mediumpurple;
+    color:darkslateblue;
+    border-color: midnightblue;
+}

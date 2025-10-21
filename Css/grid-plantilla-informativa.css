@@ -1,0 +1,81 @@
+@import url(styles.css);
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+/* Contenedor principal */
+.grid-plantilla-informativa {
+    display: grid;
+    grid-template-areas:
+        "header  header  header"
+        "menu    contenido noticias"
+        "footer  footer  footer";
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: auto 1fr auto;
+    gap: 10px;
+    height: 100vh;
+    padding: 10px;
+}
+
+/* Áreas del diseño */
+.header {
+    grid-area: header;
+    background-color:crimson;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.menu {
+    grid-area: menu;
+    background-color:aqua;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.menu li {
+    margin: 10px 0;
+    cursor: pointer;
+}
+
+.contenido {
+    grid-area: contenido;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.noticias {
+    grid-area: noticias;
+    background-color:goldenrod;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.noticia {
+    background: rgba(255, 255, 255, 0.3);
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.footer {
+    grid-area: footer;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+

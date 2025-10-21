@@ -1,0 +1,23 @@
+@import url(styles.css);
+
+/* Contenedor del grid */
+.grid-alineando-equilibrando {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(2, 100px);
+    gap: 5px;
+
+    /* Valores iniciales */
+    justify-content: center;
+    align-content: center;
+    justify-items: center;
+    align-items: center;
+
+}
+
+/* Ítems */
+.item {
+    background-color:khaki;
+    color:darkkhaki;
+    font-size: 50px;
+}
